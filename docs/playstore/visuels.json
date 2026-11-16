@@ -1,0 +1,217 @@
+{
+  "application": "GANHO Forum",
+  "version": "1.1.0",
+  "langue_defaut": "fr",
+  "sortie": "assets",
+  "cache": ".cache",
+  "theme": {
+    "palette": {
+      "indigo": "#2B33C9",
+      "violet": "#5B2BB8",
+      "violet-fonce": "#3B1F85",
+      "nuit": "#17132B",
+      "turquoise": "#0F8B6D"
+    },
+    "police": {
+      "famille": "Montserrat",
+      "fichier": "ressources/Montserrat-latin-normal.woff2",
+      "graisses": "100 900",
+      "repli": "'Segoe UI', Roboto, Arial, sans-serif"
+    },
+    "logo": "ressources/logo-mono-blanc-832w.png",
+    "fond": {
+      "de": "indigo",
+      "vers": "violet",
+      "angle": 160
+    },
+    "couleurs": {
+      "texte": "#FFFFFF",
+      "puce_fond": "#FFFFFF",
+      "puce_texte": "nuit",
+      "puce_icone_fond": "indigo",
+      "puce_icone": "#FFFFFF",
+      "cadre_appareil": "nuit"
+    }
+  },
+  "source": {
+    "type": "images"
+  },
+  "barre_etat": {
+    "mode": "aucune"
+  },
+  "mise_en_page": {
+    "ecran_largeur": 730,
+    "cadre_y": 365,
+    "biseau": 14,
+    "rayon_cadre": 84,
+    "rayon_ecran": 70,
+    "titre_haut": 100,
+    "titre_taille": 74
+  },
+  "contraintes": {
+    "captures": {
+      "nombre": 8
+    },
+    "couleurs_vives": {
+      "saturation_min": 0.5,
+      "valeur_min": 0.25,
+      "valeur_max": 0.95,
+      "fg_blanc_max": 0.25,
+      "fg_noir_max": 0.03,
+      "fg_saturation_min": 0.45
+    }
+  },
+  "feature_graphic": {
+    "fichier": "feature-graphic-1024x500.png",
+    "fond": {
+      "de": "violet-fonce",
+      "vers": "violet",
+      "angle": 125
+    },
+    "halos": [
+      {
+        "couleur": "#8FA2FF",
+        "x": 14,
+        "y": 10,
+        "rayon": 380,
+        "opacite": 0.35
+      }
+    ],
+    "ecrans": {
+      "gauche": "01-fil",
+      "droite": "02-education"
+    },
+    "ecrans_images": {
+      "gauche": ".cache/discret/01-fil.png",
+      "droite": ".cache/discret/02-education.png"
+    },
+    "textes": {
+      "fr": {
+        "slogan": "Forum, ressources et alerte",
+        "alt": "Logo blanc GANXÔ et slogan Forum, ressources et alerte sur fond violet, entre deux écrans de l'application."
+      }
+    }
+  },
+  "captures": [
+    {
+      "id": "01-fil",
+      "fichier": "01-fil.png",
+      "source": {
+        "image": ".cache/src/01-fil.png"
+      },
+      "textes": {
+        "fr": {
+          "titre": "Le fil de la communauté",
+          "alt": "Fil du forum : publications fictives avec auteur, date, mentions j'aime et réponses, barre de navigation en bas.",
+          "puces": {}
+        }
+      }
+    },
+    {
+      "id": "02-education",
+      "fichier": "02-education.png",
+      "source": {
+        "image": ".cache/src/02-education.png"
+      },
+      "textes": {
+        "fr": {
+          "titre": "Des fiches pour comprendre",
+          "alt": "Contenus éducatifs : filtres par thème, puis cartes de fiches avec catégorie, titre, résumé et durée de lecture.",
+          "puces": {}
+        }
+      }
+    },
+    {
+      "id": "03-fiche",
+      "fichier": "03-fiche.png",
+      "source": {
+        "image": ".cache/src/03-fiche.png"
+      },
+      "textes": {
+        "fr": {
+          "titre": "Lire à son rythme",
+          "alt": "Fiche éducative sur les deepfakes : thème, durée, titre, chapô et intertitres en grands caractères lisibles.",
+          "puces": {}
+        }
+      }
+    },
+    {
+      "id": "04-bd-bulles",
+      "fichier": "04-bd-bulles.png",
+      "source": {
+        "image": ".cache/src/04-bd-bulles.png"
+      },
+      "textes": {
+        "fr": {
+          "titre": "BD à bulles de conversation",
+          "alt": "Lecteur de bande dessinée : planche illustrée, puis bulles ce qu'on dit, pense et ressent, avec boutons case précédente et suivante.",
+          "puces": {}
+        }
+      }
+    },
+    {
+      "id": "05-alerte",
+      "fichier": "05-alerte.png",
+      "source": {
+        "image": ".cache/src/05-alerte.png"
+      },
+      "textes": {
+        "fr": {
+          "titre": "Une alerte guidée pas à pas",
+          "alt": "Alerte VBG en discussion guidée : message de l'assistant, quatre réponses rapides, champ de saisie et bouton SOS à maintenir 2 secondes.",
+          "puces": {}
+        }
+      }
+    },
+    {
+      "id": "06-profil",
+      "fichier": "06-profil.png",
+      "source": {
+        "image": ".cache/src/06-profil.png"
+      },
+      "textes": {
+        "fr": {
+          "titre": "Profils et publications",
+          "alt": "Profil d'une personne fictive : photo, présentation, compteurs, onglets Publications, Médias et J'aime, puis première publication.",
+          "puces": {}
+        }
+      }
+    },
+    {
+      "id": "07-signaler",
+      "fichier": "07-signaler.png",
+      "source": {
+        "image": ".cache/src/07-signaler.png"
+      },
+      "textes": {
+        "fr": {
+          "titre": "Signaler ou bloquer",
+          "alt": "Menu d'options d'une publication : copier le lien, signaler cette publication, bloquer l'auteur, au-dessus du fil et des stories.",
+          "puces": {}
+        }
+      }
+    },
+    {
+      "id": "08-nuit",
+      "fichier": "08-nuit.png",
+      "source": {
+        "image": ".cache/src/08-nuit.png"
+      },
+      "textes": {
+        "fr": {
+          "titre": "Un mode nuit reposant",
+          "alt": "Mode nuit : liste de bandes dessinées sur fond sombre, titre, description, couverture illustrée et barre de navigation.",
+          "puces": {}
+        }
+      }
+    }
+  ],
+  "fiche": {
+    "fichier": "PUBLICATION_PLAY_STORE.md"
+  },
+  "icone": {
+    "source": "ressources/icone-lancement-512.png",
+    "fichier": "icon-512.png",
+    "fond": "#2B33C9"
+  }
+}

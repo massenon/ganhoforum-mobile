@@ -1,0 +1,718 @@
+{
+ "kit": "playstore-kit",
+ "version_kit": "1.1.0",
+ "application": "GANHO Forum",
+ "langue": "fr",
+ "regles_google": {
+  "version": "2026.11.1",
+  "date_verification": "2026-11-09",
+  "age_jours": 7,
+  "validite_jours": 180,
+  "perimee": false
+ },
+ "avertissements": [],
+ "resultats": [
+  {
+   "visuel": "ensemble",
+   "controle": "nombre de captures",
+   "ok": true,
+   "detail": "8 (attendu 8)"
+  },
+  {
+   "visuel": "ensemble",
+   "controle": "police chargée depuis un fichier embarqué (rendu indépendant des polices système)",
+   "ok": true,
+   "detail": "12/12 visuels ; "
+  },
+  {
+   "visuel": "feature-graphic",
+   "controle": "dimensions",
+   "ok": true,
+   "detail": "1024x500 (attendu 1024x500)"
+  },
+  {
+   "visuel": "feature-graphic",
+   "controle": "PNG 24 bits sans alpha",
+   "ok": true,
+   "detail": "profondeur 8, type de couleur 2 (2 = RVB), blocs []"
+  },
+  {
+   "visuel": "feature-graphic",
+   "controle": "poids",
+   "ok": true,
+   "detail": "0.26 Mo (< 15 Mo)"
+  },
+  {
+   "visuel": "feature-graphic",
+   "controle": "mode Pillow RGB",
+   "ok": true,
+   "detail": "RGB"
+  },
+  {
+   "visuel": "feature-graphic",
+   "controle": "aire du texte <= 20 %",
+   "ok": true,
+   "detail": "3.3 %"
+  },
+  {
+   "visuel": "feature-graphic",
+   "controle": "contraste texte >= 4.5:1",
+   "ok": true,
+   "detail": "pire cas 9.36:1"
+  },
+  {
+   "visuel": "feature-graphic",
+   "controle": "couleurs vives (blanc < 25 %, noir < 3 %, saturation moyenne > 0.45)",
+   "ok": true,
+   "detail": "blanc 14 %, noir 1.2 %, saturation 0.51"
+  },
+  {
+   "visuel": "01-fil",
+   "controle": "dimensions",
+   "ok": true,
+   "detail": "1080x1920 (attendu 1080x1920)"
+  },
+  {
+   "visuel": "01-fil",
+   "controle": "PNG 24 bits sans alpha",
+   "ok": true,
+   "detail": "profondeur 8, type de couleur 2 (2 = RVB), blocs []"
+  },
+  {
+   "visuel": "01-fil",
+   "controle": "poids",
+   "ok": true,
+   "detail": "0.50 Mo (< 8 Mo)"
+  },
+  {
+   "visuel": "01-fil",
+   "controle": "ratio 9:16",
+   "ok": true,
+   "detail": "1080/1920"
+  },
+  {
+   "visuel": "01-fil",
+   "controle": "mode Pillow RGB",
+   "ok": true,
+   "detail": "RGB"
+  },
+  {
+   "visuel": "01-fil",
+   "controle": "aire du texte <= 20 %",
+   "ok": true,
+   "detail": "4.1 %"
+  },
+  {
+   "visuel": "01-fil",
+   "controle": "contraste texte >= 4.5:1",
+   "ok": true,
+   "detail": "pire cas 8.63:1"
+  },
+  {
+   "visuel": "01-fil",
+   "controle": "fond de marque vif (dégradé de couleurs saturées, ni noir ni blanc)",
+   "ok": true,
+   "detail": "#2B33C9 s=0.79 v=0.79 ; #5B2BB8 s=0.77 v=0.72"
+  },
+  {
+   "visuel": "01-fil",
+   "controle": "barre d'état propre",
+   "ok": true,
+   "detail": "sans barre d'état dans la source (mode « aucune »)"
+  },
+  {
+   "visuel": "02-education",
+   "controle": "dimensions",
+   "ok": true,
+   "detail": "1080x1920 (attendu 1080x1920)"
+  },
+  {
+   "visuel": "02-education",
+   "controle": "PNG 24 bits sans alpha",
+   "ok": true,
+   "detail": "profondeur 8, type de couleur 2 (2 = RVB), blocs []"
+  },
+  {
+   "visuel": "02-education",
+   "controle": "poids",
+   "ok": true,
+   "detail": "0.54 Mo (< 8 Mo)"
+  },
+  {
+   "visuel": "02-education",
+   "controle": "ratio 9:16",
+   "ok": true,
+   "detail": "1080/1920"
+  },
+  {
+   "visuel": "02-education",
+   "controle": "mode Pillow RGB",
+   "ok": true,
+   "detail": "RGB"
+  },
+  {
+   "visuel": "02-education",
+   "controle": "aire du texte <= 20 %",
+   "ok": true,
+   "detail": "4.6 %"
+  },
+  {
+   "visuel": "02-education",
+   "controle": "contraste texte >= 4.5:1",
+   "ok": true,
+   "detail": "pire cas 8.63:1"
+  },
+  {
+   "visuel": "02-education",
+   "controle": "fond de marque vif (dégradé de couleurs saturées, ni noir ni blanc)",
+   "ok": true,
+   "detail": "#2B33C9 s=0.79 v=0.79 ; #5B2BB8 s=0.77 v=0.72"
+  },
+  {
+   "visuel": "02-education",
+   "controle": "barre d'état propre",
+   "ok": true,
+   "detail": "sans barre d'état dans la source (mode « aucune »)"
+  },
+  {
+   "visuel": "03-fiche",
+   "controle": "dimensions",
+   "ok": true,
+   "detail": "1080x1920 (attendu 1080x1920)"
+  },
+  {
+   "visuel": "03-fiche",
+   "controle": "PNG 24 bits sans alpha",
+   "ok": true,
+   "detail": "profondeur 8, type de couleur 2 (2 = RVB), blocs []"
+  },
+  {
+   "visuel": "03-fiche",
+   "controle": "poids",
+   "ok": true,
+   "detail": "0.52 Mo (< 8 Mo)"
+  },
+  {
+   "visuel": "03-fiche",
+   "controle": "ratio 9:16",
+   "ok": true,
+   "detail": "1080/1920"
+  },
+  {
+   "visuel": "03-fiche",
+   "controle": "mode Pillow RGB",
+   "ok": true,
+   "detail": "RGB"
+  },
+  {
+   "visuel": "03-fiche",
+   "controle": "aire du texte <= 20 %",
+   "ok": true,
+   "detail": "2.9 %"
+  },
+  {
+   "visuel": "03-fiche",
+   "controle": "contraste texte >= 4.5:1",
+   "ok": true,
+   "detail": "pire cas 8.63:1"
+  },
+  {
+   "visuel": "03-fiche",
+   "controle": "fond de marque vif (dégradé de couleurs saturées, ni noir ni blanc)",
+   "ok": true,
+   "detail": "#2B33C9 s=0.79 v=0.79 ; #5B2BB8 s=0.77 v=0.72"
+  },
+  {
+   "visuel": "03-fiche",
+   "controle": "barre d'état propre",
+   "ok": true,
+   "detail": "sans barre d'état dans la source (mode « aucune »)"
+  },
+  {
+   "visuel": "04-bd-bulles",
+   "controle": "dimensions",
+   "ok": true,
+   "detail": "1080x1920 (attendu 1080x1920)"
+  },
+  {
+   "visuel": "04-bd-bulles",
+   "controle": "PNG 24 bits sans alpha",
+   "ok": true,
+   "detail": "profondeur 8, type de couleur 2 (2 = RVB), blocs []"
+  },
+  {
+   "visuel": "04-bd-bulles",
+   "controle": "poids",
+   "ok": true,
+   "detail": "0.67 Mo (< 8 Mo)"
+  },
+  {
+   "visuel": "04-bd-bulles",
+   "controle": "ratio 9:16",
+   "ok": true,
+   "detail": "1080/1920"
+  },
+  {
+   "visuel": "04-bd-bulles",
+   "controle": "mode Pillow RGB",
+   "ok": true,
+   "detail": "RGB"
+  },
+  {
+   "visuel": "04-bd-bulles",
+   "controle": "aire du texte <= 20 %",
+   "ok": true,
+   "detail": "4.5 %"
+  },
+  {
+   "visuel": "04-bd-bulles",
+   "controle": "contraste texte >= 4.5:1",
+   "ok": true,
+   "detail": "pire cas 8.63:1"
+  },
+  {
+   "visuel": "04-bd-bulles",
+   "controle": "fond de marque vif (dégradé de couleurs saturées, ni noir ni blanc)",
+   "ok": true,
+   "detail": "#2B33C9 s=0.79 v=0.79 ; #5B2BB8 s=0.77 v=0.72"
+  },
+  {
+   "visuel": "04-bd-bulles",
+   "controle": "barre d'état propre",
+   "ok": true,
+   "detail": "sans barre d'état dans la source (mode « aucune »)"
+  },
+  {
+   "visuel": "05-alerte",
+   "controle": "dimensions",
+   "ok": true,
+   "detail": "1080x1920 (attendu 1080x1920)"
+  },
+  {
+   "visuel": "05-alerte",
+   "controle": "PNG 24 bits sans alpha",
+   "ok": true,
+   "detail": "profondeur 8, type de couleur 2 (2 = RVB), blocs []"
+  },
+  {
+   "visuel": "05-alerte",
+   "controle": "poids",
+   "ok": true,
+   "detail": "0.50 Mo (< 8 Mo)"
+  },
+  {
+   "visuel": "05-alerte",
+   "controle": "ratio 9:16",
+   "ok": true,
+   "detail": "1080/1920"
+  },
+  {
+   "visuel": "05-alerte",
+   "controle": "mode Pillow RGB",
+   "ok": true,
+   "detail": "RGB"
+  },
+  {
+   "visuel": "05-alerte",
+   "controle": "aire du texte <= 20 %",
+   "ok": true,
+   "detail": "4.4 %"
+  },
+  {
+   "visuel": "05-alerte",
+   "controle": "contraste texte >= 4.5:1",
+   "ok": true,
+   "detail": "pire cas 8.61:1"
+  },
+  {
+   "visuel": "05-alerte",
+   "controle": "fond de marque vif (dégradé de couleurs saturées, ni noir ni blanc)",
+   "ok": true,
+   "detail": "#2B33C9 s=0.79 v=0.79 ; #5B2BB8 s=0.77 v=0.72"
+  },
+  {
+   "visuel": "05-alerte",
+   "controle": "barre d'état propre",
+   "ok": true,
+   "detail": "sans barre d'état dans la source (mode « aucune »)"
+  },
+  {
+   "visuel": "06-profil",
+   "controle": "dimensions",
+   "ok": true,
+   "detail": "1080x1920 (attendu 1080x1920)"
+  },
+  {
+   "visuel": "06-profil",
+   "controle": "PNG 24 bits sans alpha",
+   "ok": true,
+   "detail": "profondeur 8, type de couleur 2 (2 = RVB), blocs []"
+  },
+  {
+   "visuel": "06-profil",
+   "controle": "poids",
+   "ok": true,
+   "detail": "0.44 Mo (< 8 Mo)"
+  },
+  {
+   "visuel": "06-profil",
+   "controle": "ratio 9:16",
+   "ok": true,
+   "detail": "1080/1920"
+  },
+  {
+   "visuel": "06-profil",
+   "controle": "mode Pillow RGB",
+   "ok": true,
+   "detail": "RGB"
+  },
+  {
+   "visuel": "06-profil",
+   "controle": "aire du texte <= 20 %",
+   "ok": true,
+   "detail": "3.7 %"
+  },
+  {
+   "visuel": "06-profil",
+   "controle": "contraste texte >= 4.5:1",
+   "ok": true,
+   "detail": "pire cas 8.63:1"
+  },
+  {
+   "visuel": "06-profil",
+   "controle": "fond de marque vif (dégradé de couleurs saturées, ni noir ni blanc)",
+   "ok": true,
+   "detail": "#2B33C9 s=0.79 v=0.79 ; #5B2BB8 s=0.77 v=0.72"
+  },
+  {
+   "visuel": "06-profil",
+   "controle": "barre d'état propre",
+   "ok": true,
+   "detail": "sans barre d'état dans la source (mode « aucune »)"
+  },
+  {
+   "visuel": "07-signaler",
+   "controle": "dimensions",
+   "ok": true,
+   "detail": "1080x1920 (attendu 1080x1920)"
+  },
+  {
+   "visuel": "07-signaler",
+   "controle": "PNG 24 bits sans alpha",
+   "ok": true,
+   "detail": "profondeur 8, type de couleur 2 (2 = RVB), blocs []"
+  },
+  {
+   "visuel": "07-signaler",
+   "controle": "poids",
+   "ok": true,
+   "detail": "0.45 Mo (< 8 Mo)"
+  },
+  {
+   "visuel": "07-signaler",
+   "controle": "ratio 9:16",
+   "ok": true,
+   "detail": "1080/1920"
+  },
+  {
+   "visuel": "07-signaler",
+   "controle": "mode Pillow RGB",
+   "ok": true,
+   "detail": "RGB"
+  },
+  {
+   "visuel": "07-signaler",
+   "controle": "aire du texte <= 20 %",
+   "ok": true,
+   "detail": "3.3 %"
+  },
+  {
+   "visuel": "07-signaler",
+   "controle": "contraste texte >= 4.5:1",
+   "ok": true,
+   "detail": "pire cas 8.63:1"
+  },
+  {
+   "visuel": "07-signaler",
+   "controle": "fond de marque vif (dégradé de couleurs saturées, ni noir ni blanc)",
+   "ok": true,
+   "detail": "#2B33C9 s=0.79 v=0.79 ; #5B2BB8 s=0.77 v=0.72"
+  },
+  {
+   "visuel": "07-signaler",
+   "controle": "barre d'état propre",
+   "ok": true,
+   "detail": "sans barre d'état dans la source (mode « aucune »)"
+  },
+  {
+   "visuel": "08-nuit",
+   "controle": "dimensions",
+   "ok": true,
+   "detail": "1080x1920 (attendu 1080x1920)"
+  },
+  {
+   "visuel": "08-nuit",
+   "controle": "PNG 24 bits sans alpha",
+   "ok": true,
+   "detail": "profondeur 8, type de couleur 2 (2 = RVB), blocs []"
+  },
+  {
+   "visuel": "08-nuit",
+   "controle": "poids",
+   "ok": true,
+   "detail": "0.75 Mo (< 8 Mo)"
+  },
+  {
+   "visuel": "08-nuit",
+   "controle": "ratio 9:16",
+   "ok": true,
+   "detail": "1080/1920"
+  },
+  {
+   "visuel": "08-nuit",
+   "controle": "mode Pillow RGB",
+   "ok": true,
+   "detail": "RGB"
+  },
+  {
+   "visuel": "08-nuit",
+   "controle": "aire du texte <= 20 %",
+   "ok": true,
+   "detail": "3.9 %"
+  },
+  {
+   "visuel": "08-nuit",
+   "controle": "contraste texte >= 4.5:1",
+   "ok": true,
+   "detail": "pire cas 8.63:1"
+  },
+  {
+   "visuel": "08-nuit",
+   "controle": "fond de marque vif (dégradé de couleurs saturées, ni noir ni blanc)",
+   "ok": true,
+   "detail": "#2B33C9 s=0.79 v=0.79 ; #5B2BB8 s=0.77 v=0.72"
+  },
+  {
+   "visuel": "08-nuit",
+   "controle": "barre d'état propre",
+   "ok": true,
+   "detail": "sans barre d'état dans la source (mode « aucune »)"
+  },
+  {
+   "visuel": "feature-graphic/slogan",
+   "controle": "mots interdits",
+   "ok": true,
+   "detail": "aucun"
+  },
+  {
+   "visuel": "feature-graphic/alt",
+   "controle": "mots interdits",
+   "ok": true,
+   "detail": "aucun"
+  },
+  {
+   "visuel": "feature-graphic/alt",
+   "controle": "alt <= 140 caractères",
+   "ok": true,
+   "detail": "107"
+  },
+  {
+   "visuel": "feature-graphic/alt",
+   "controle": "alt sans « image de »",
+   "ok": true,
+   "detail": "Logo blanc GANXÔ et slogan Forum, ressou"
+  },
+  {
+   "visuel": "01-fil/titre",
+   "controle": "mots interdits",
+   "ok": true,
+   "detail": "aucun"
+  },
+  {
+   "visuel": "01-fil/alt",
+   "controle": "mots interdits",
+   "ok": true,
+   "detail": "aucun"
+  },
+  {
+   "visuel": "01-fil/alt",
+   "controle": "alt <= 140 caractères",
+   "ok": true,
+   "detail": "112"
+  },
+  {
+   "visuel": "01-fil/alt",
+   "controle": "alt sans « image de »",
+   "ok": true,
+   "detail": "Fil du forum : publications fictives ave"
+  },
+  {
+   "visuel": "02-education/titre",
+   "controle": "mots interdits",
+   "ok": true,
+   "detail": "aucun"
+  },
+  {
+   "visuel": "02-education/alt",
+   "controle": "mots interdits",
+   "ok": true,
+   "detail": "aucun"
+  },
+  {
+   "visuel": "02-education/alt",
+   "controle": "alt <= 140 caractères",
+   "ok": true,
+   "detail": "112"
+  },
+  {
+   "visuel": "02-education/alt",
+   "controle": "alt sans « image de »",
+   "ok": true,
+   "detail": "Contenus éducatifs : filtres par thème, "
+  },
+  {
+   "visuel": "03-fiche/titre",
+   "controle": "mots interdits",
+   "ok": true,
+   "detail": "aucun"
+  },
+  {
+   "visuel": "03-fiche/alt",
+   "controle": "mots interdits",
+   "ok": true,
+   "detail": "aucun"
+  },
+  {
+   "visuel": "03-fiche/alt",
+   "controle": "alt <= 140 caractères",
+   "ok": true,
+   "detail": "108"
+  },
+  {
+   "visuel": "03-fiche/alt",
+   "controle": "alt sans « image de »",
+   "ok": true,
+   "detail": "Fiche éducative sur les deepfakes : thèm"
+  },
+  {
+   "visuel": "04-bd-bulles/titre",
+   "controle": "mots interdits",
+   "ok": true,
+   "detail": "aucun"
+  },
+  {
+   "visuel": "04-bd-bulles/alt",
+   "controle": "mots interdits",
+   "ok": true,
+   "detail": "aucun"
+  },
+  {
+   "visuel": "04-bd-bulles/alt",
+   "controle": "alt <= 140 caractères",
+   "ok": true,
+   "detail": "132"
+  },
+  {
+   "visuel": "04-bd-bulles/alt",
+   "controle": "alt sans « image de »",
+   "ok": true,
+   "detail": "Lecteur de bande dessinée : planche illu"
+  },
+  {
+   "visuel": "05-alerte/titre",
+   "controle": "mots interdits",
+   "ok": true,
+   "detail": "aucun"
+  },
+  {
+   "visuel": "05-alerte/alt",
+   "controle": "mots interdits",
+   "ok": true,
+   "detail": "aucun"
+  },
+  {
+   "visuel": "05-alerte/alt",
+   "controle": "alt <= 140 caractères",
+   "ok": true,
+   "detail": "136"
+  },
+  {
+   "visuel": "05-alerte/alt",
+   "controle": "alt sans « image de »",
+   "ok": true,
+   "detail": "Alerte VBG en discussion guidée : messag"
+  },
+  {
+   "visuel": "06-profil/titre",
+   "controle": "mots interdits",
+   "ok": true,
+   "detail": "aucun"
+  },
+  {
+   "visuel": "06-profil/alt",
+   "controle": "mots interdits",
+   "ok": true,
+   "detail": "aucun"
+  },
+  {
+   "visuel": "06-profil/alt",
+   "controle": "alt <= 140 caractères",
+   "ok": true,
+   "detail": "130"
+  },
+  {
+   "visuel": "06-profil/alt",
+   "controle": "alt sans « image de »",
+   "ok": true,
+   "detail": "Profil d'une personne fictive : photo, p"
+  },
+  {
+   "visuel": "07-signaler/titre",
+   "controle": "mots interdits",
+   "ok": true,
+   "detail": "aucun"
+  },
+  {
+   "visuel": "07-signaler/alt",
+   "controle": "mots interdits",
+   "ok": true,
+   "detail": "aucun"
+  },
+  {
+   "visuel": "07-signaler/alt",
+   "controle": "alt <= 140 caractères",
+   "ok": true,
+   "detail": "129"
+  },
+  {
+   "visuel": "07-signaler/alt",
+   "controle": "alt sans « image de »",
+   "ok": true,
+   "detail": "Menu d'options d'une publication : copie"
+  },
+  {
+   "visuel": "08-nuit/titre",
+   "controle": "mots interdits",
+   "ok": true,
+   "detail": "aucun"
+  },
+  {
+   "visuel": "08-nuit/alt",
+   "controle": "mots interdits",
+   "ok": true,
+   "detail": "aucun"
+  },
+  {
+   "visuel": "08-nuit/alt",
+   "controle": "alt <= 140 caractères",
+   "ok": true,
+   "detail": "119"
+  },
+  {
+   "visuel": "08-nuit/alt",
+   "controle": "alt sans « image de »",
+   "ok": true,
+   "detail": "Mode nuit : liste de bandes dessinées su"
+  }
+ ]
+}

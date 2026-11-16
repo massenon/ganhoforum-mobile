@@ -1,0 +1,70 @@
+{
+ "kit": "playstore-kit",
+ "version_kit": "1.1.0",
+ "application": "GANHO Forum",
+ "langue": "fr",
+ "regles_google": {
+  "version": "2026.11.1",
+  "date_verification": "2026-11-09",
+  "age_jours": 7,
+  "validite_jours": 180,
+  "perimee": false
+ },
+ "avertissements": [],
+ "resultats": [
+  {
+   "visuel": "icon-512",
+   "controle": "dimensions 512x512",
+   "ok": true,
+   "detail": "512x512"
+  },
+  {
+   "visuel": "icon-512",
+   "controle": "PNG 32 bits (RVB + alpha, 8 bits par canal)",
+   "ok": true,
+   "detail": "profondeur 8, type de couleur 6 (6 = RVBA)"
+  },
+  {
+   "visuel": "icon-512",
+   "controle": "poids <= 1024 Ko",
+   "ok": true,
+   "detail": "11 Ko"
+  },
+  {
+   "visuel": "icon-512",
+   "controle": "carré plein : aucun pixel transparent",
+   "ok": true,
+   "detail": "alpha minimal 255"
+  },
+  {
+   "visuel": "icon-512",
+   "controle": "pas de coins arrondis (les coins ont la couleur du fond voisin)",
+   "ok": true,
+   "detail": "écart maximal des coins 0 (limite 30)"
+  },
+  {
+   "visuel": "icon-512",
+   "controle": "pas d'ombre ni de transparence douce dans la source (<= 0.5 % de pixels)",
+   "ok": true,
+   "detail": "0.0 % de pixels semi-transparents"
+  },
+  {
+   "visuel": "icon-512",
+   "controle": "motif visible",
+   "ok": true,
+   "detail": "192510 pixels de motif"
+  },
+  {
+   "visuel": "icon-512",
+   "controle": "marge de sécurité : motif dans un cercle de 80 % du côté",
+   "ok": false,
+   "detail": "distance maximale 319.3 px (limite 204.8 px), 64478 pixel(s) dehors"
+  },
+  {
+   "visuel": "icon-512",
+   "controle": "contraste motif / fond >= 3.0:1",
+   "ok": false,
+   "detail": "2.22:1"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+# Modèle de android/key.properties : copier en `key.properties` et remplir.
+# Le vrai fichier et le keystore sont ignorés par git : ne JAMAIS les commiter ni les envoyer.
+# Les sauvegarder dans un coffre de mots de passe (perdre la clé de téléversement oblige à passer par le support Play).
+storePassword=changez-moi
+keyPassword=changez-moi
+keyAlias=upload
+storeFile=../keystore/ganho-forum-upload.jks
