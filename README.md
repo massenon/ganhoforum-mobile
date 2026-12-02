@@ -75,6 +75,6 @@ forumganho-mobile/
 └── docs/               Aperçu, audit de fidélité, dossier de publication Google Play
 ```
 
-## Licence
+## Crédits
 
-Voir le fichier [LICENSE](LICENSE) s'il est présent. Les photos du carrousel viennent de Pexels.
+Projet personnel. Les photos du carrousel viennent de Pexels.
